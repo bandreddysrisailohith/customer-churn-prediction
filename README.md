@@ -239,6 +239,6 @@ This project was built to demonstrate skills from:
 
 ## Portfolio
 
-- **Project 1:** [Descriptive Analytics — Link](https://github.com/yourusername/project-1)
-- **Project 2:** [Descriptive Analytics — Link](https://github.com/yourusername/project-2)
+- **Project 1:** [Descriptive Analytics — Link](https://github.com/bandreddysrisailohith/superstore-sales-analysis)
+- **Project 2:** [Descriptive Analytics — Link](https://github.com/bandreddysrisailohith/ecommerce-sql-analysis)
 - **Project 3:** This project — Predictive ML with Python
